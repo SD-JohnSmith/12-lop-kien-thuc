@@ -28,3 +28,18 @@ Khung chương trình là Chương trình Giáo dục phổ thông 2018 của B�
 Các cập nhật năm 2025–2026 chỉ được đưa vào khi có văn bản hoặc nguồn chính thức xác minh được. Không xem vài bài mẫu trong phiên bản nền này là thư viện kiến thức hoàn chỉnh.
 
 Nguồn chính thức ưu tiên: [Bộ Giáo dục và Đào tạo](https://moet.gov.vn/).
+
+## Kiến thức hôm nay — cập nhật tự động
+
+- Trang chủ đọc dữ liệu từ `data/daily.json`.
+- Nội dung được chọn từ ngân hàng học liệu đã biên tập tại `data/daily-bank.json`.
+- GitHub Actions chạy theo lịch **00:07 UTC mỗi ngày (07:07 giờ Việt Nam)** và cập nhật tệp dữ liệu.
+- Có thể chạy thủ công trong GitHub: **Actions → Update daily knowledge → Run workflow**.
+- Bộ cập nhật không tự bịa kiến thức hoặc tự thu thập tin tức chưa kiểm chứng. Đây là cơ chế luân phiên nội dung đã chuẩn bị; muốn thêm kiến thức mới cần bổ sung và rà soát ngân hàng học liệu.
+- Nếu lịch chạy bị GitHub trì hoãn hoặc Actions chưa được bật, trang vẫn hiển thị nội dung dự phòng.
+
+Các tệp liên quan:
+- `data/daily-bank.json`: ngân hàng nội dung.
+- `data/daily.json`: nội dung đang hiển thị.
+- `scripts/update-daily.mjs`: chọn nội dung theo ngày.
+- `.github/workflows/daily-knowledge.yml`: lịch chạy tự động.
