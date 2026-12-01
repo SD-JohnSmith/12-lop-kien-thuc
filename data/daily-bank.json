@@ -1,0 +1,100 @@
+[
+  {
+    "category": "Toán học",
+    "title": "Số chẵn và số lẻ",
+    "summary": "Có thể phân loại số nguyên theo tính chẵn lẻ.",
+    "body": "Một số nguyên chia hết cho 2 là số chẵn. Một số nguyên không chia hết cho 2 là số lẻ. Chữ số tận cùng giúp nhận biết nhanh: 0, 2, 4, 6, 8 là chẵn; 1, 3, 5, 7, 9 là lẻ.",
+    "challenge": "Trong các số 18, 27, 40, 53, số nào là số chẵn?"
+  },
+  {
+    "category": "Tiếng Việt",
+    "title": "Phân biệt từ đồng nghĩa",
+    "summary": "Từ đồng nghĩa là những từ có nghĩa giống hoặc gần giống nhau.",
+    "body": "Ví dụ: chăm chỉ và siêng năng có nghĩa gần giống nhau. Tuy vậy, cần xem sắc thái và ngữ cảnh để chọn từ phù hợp.",
+    "challenge": "Tìm hai từ gần nghĩa với từ 'dũng cảm'."
+  },
+  {
+    "category": "Khoa học",
+    "title": "Nước có thể tồn tại ở ba thể",
+    "summary": "Trong điều kiện thông thường, nước có thể ở thể rắn, lỏng và khí.",
+    "body": "Nước đá là thể rắn, nước uống là thể lỏng, hơi nước là thể khí. Khi nhiệt độ hoặc điều kiện thay đổi, nước có thể chuyển thể.",
+    "challenge": "Hãy nêu một ví dụ nước chuyển từ thể lỏng sang thể rắn."
+  },
+  {
+    "category": "Tiếng Anh",
+    "title": "Một cách ghi nhớ từ vựng",
+    "summary": "Học từ mới trong câu giúp hiểu cách dùng thay vì chỉ học nghĩa riêng lẻ.",
+    "body": "Khi học một từ, hãy ghi nghĩa, cách phát âm và một câu ngắn có chứa từ đó. Ôn lại sau một khoảng thời gian giúp củng cố trí nhớ.",
+    "challenge": "Chọn một từ tiếng Anh mới và tự đặt một câu đơn giản với từ đó."
+  },
+  {
+    "category": "Toán học",
+    "title": "Thứ tự thực hiện phép tính",
+    "summary": "Biểu thức có nhiều phép tính cần được thực hiện theo quy tắc.",
+    "body": "Thông thường, thực hiện phép tính trong ngoặc trước; tiếp theo là lũy thừa; rồi nhân, chia; cuối cùng cộng, trừ. Các phép cùng mức ưu tiên được tính từ trái sang phải.",
+    "challenge": "Tính 6 + 3 × 2. Vì sao không cộng trước?"
+  },
+  {
+    "category": "Phương pháp học",
+    "title": "Chia bài học thành phần nhỏ",
+    "summary": "Một bài dài sẽ dễ tiếp cận hơn khi chia thành các mục ngắn có mục tiêu rõ.",
+    "body": "Đọc một mục, tạm dừng để tóm tắt ý chính, làm một câu hỏi nhỏ rồi mới chuyển sang mục tiếp theo. Cách này giúp phát hiện sớm phần chưa hiểu.",
+    "challenge": "Chọn một bài đang học và chia thành ba mục nhỏ."
+  },
+  {
+    "category": "Khoa học",
+    "title": "Bóng đổ thay đổi theo vị trí nguồn sáng",
+    "summary": "Bóng hình thành khi một vật cản ánh sáng.",
+    "body": "Khi vị trí nguồn sáng thay đổi, hướng và kích thước bóng thường thay đổi theo. Có thể quan sát điều này với ánh sáng Mặt Trời trong ngày.",
+    "challenge": "Quan sát bóng của một vật vào hai thời điểm khác nhau và mô tả điểm khác biệt."
+  },
+  {
+    "category": "Ngữ văn",
+    "title": "Luận điểm và dẫn chứng",
+    "summary": "Luận điểm nêu ý chính; dẫn chứng giúp làm rõ và tăng sức thuyết phục.",
+    "body": "Khi đọc văn bản nghị luận, hãy xác định người viết muốn khẳng định điều gì, sau đó tìm lí lẽ và dẫn chứng hỗ trợ cho ý kiến ấy.",
+    "challenge": "Viết một luận điểm ngắn về lợi ích của việc đọc sách và nêu một dẫn chứng."
+  },
+  {
+    "category": "Toán học",
+    "title": "Ước lượng trước khi tính",
+    "summary": "Ước lượng giúp kiểm tra xem kết quả tính toán có hợp lý không.",
+    "body": "Có thể làm tròn các số đến hàng phù hợp để dự đoán kết quả gần đúng. Sau khi tính chính xác, so sánh hai kết quả để phát hiện sai sót.",
+    "challenge": "Ước lượng 198 + 304 bằng cách làm tròn đến hàng trăm."
+  },
+  {
+    "category": "Tiếng Anh",
+    "title": "Phân biệt 'there is' và 'there are'",
+    "summary": "Hai cấu trúc này dùng để nói có thứ gì ở đâu.",
+    "body": "Dùng 'there is' với danh từ số ít hoặc không đếm được; dùng 'there are' với danh từ số nhiều. Ví dụ: There is a book. There are two books.",
+    "challenge": "Điền is hoặc are: There ___ three apples on the table."
+  },
+  {
+    "category": "Kỹ năng học tập",
+    "title": "Ôn tập bằng cách tự kiểm tra",
+    "summary": "Tự trả lời câu hỏi mà không nhìn tài liệu giúp nhận ra phần đã hiểu.",
+    "body": "Sau khi học, hãy đóng tài liệu và viết ra những ý mình nhớ được. Sau đó mở lại để kiểm tra, bổ sung và sửa những chỗ thiếu.",
+    "challenge": "Tạo ba câu hỏi ngắn từ bài học gần nhất và thử trả lời không nhìn vở."
+  },
+  {
+    "category": "Khoa học",
+    "title": "Thực vật cần điều kiện sống phù hợp",
+    "summary": "Nước, ánh sáng, không khí và chất khoáng là những yếu tố quan trọng với nhiều loài thực vật.",
+    "body": "Nhu cầu cụ thể khác nhau giữa các loài. Khi tìm hiểu một cây, hãy quan sát điều kiện môi trường và sự phát triển của cây thay vì kết luận chỉ từ một lần quan sát.",
+    "challenge": "Nêu hai yếu tố môi trường ảnh hưởng đến sự phát triển của cây."
+  },
+  {
+    "category": "Toán học",
+    "title": "Kiểm tra phép cộng bằng phép trừ",
+    "summary": "Phép trừ có thể giúp kiểm tra lại kết quả phép cộng.",
+    "body": "Nếu a + b = c thì có thể kiểm tra bằng c − a = b hoặc c − b = a. Ví dụ 7 + 5 = 12; kiểm tra 12 − 7 = 5.",
+    "challenge": "Tính 26 + 14 rồi dùng phép trừ để kiểm tra."
+  },
+  {
+    "category": "Ngữ văn",
+    "title": "Tóm tắt không phải chép lại",
+    "summary": "Tóm tắt là giữ lại ý chính và lược bỏ chi tiết phụ.",
+    "body": "Đọc toàn văn bản, xác định nội dung chính của từng phần, rồi diễn đạt lại bằng câu ngắn của mình. Không làm thay đổi ý nghĩa của văn bản.",
+    "challenge": "Tóm tắt một đoạn văn trong sách bằng hai câu."
+  }
+]\n
