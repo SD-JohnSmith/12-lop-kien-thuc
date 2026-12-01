@@ -43,3 +43,11 @@ Các tệp liên quan:
 - `data/daily.json`: nội dung đang hiển thị.
 - `scripts/update-daily.mjs`: chọn nội dung theo ngày.
 - `.github/workflows/daily-knowledge.yml`: lịch chạy tự động.
+
+## Thư viện Toán học lớp 1
+
+- Dữ liệu bài học có cấu trúc tại `data/math-grade-1.json`, hiện gồm 10 bài thuộc số và phép tính, hình học, đo lường, thời gian và dữ liệu.
+- Chọn **Lớp 1** trên trang chủ để mở danh sách bài học.
+- Mỗi bài có kiến thức cốt lõi, hướng dẫn từng bước, ví dụ, bài tập và đáp án kèm giải thích.
+- Học liệu cũng được lưu dạng Markdown tại `toan-lop-1/chu-de-1-so-trong-pham-vi-10.md`.
+- Đây là nội dung tự biên soạn theo khung tham chiếu GDPT 2018; cần tiếp tục đối chiếu yêu cầu cần đạt chi tiết và rà soát chuyên môn trước khi ghi nhận là đã thẩm định chính thức.
