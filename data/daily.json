@@ -1,0 +1,8 @@
+{
+  "category": "Toán học",
+  "title": "Số chẵn và số lẻ",
+  "summary": "Có thể phân loại số nguyên theo tính chẵn lẻ.",
+  "body": "Một số nguyên chia hết cho 2 là số chẵn. Một số nguyên không chia hết cho 2 là số lẻ. Chữ số tận cùng giúp nhận biết nhanh: 0, 2, 4, 6, 8 là chẵn; 1, 3, 5, 7, 9 là lẻ.",
+  "challenge": "Trong các số 18, 27, 40, 53, số nào là số chẵn?",
+  "date": "2026-12-01"
+}\n
