@@ -1,0 +1,322 @@
+[
+  {
+    "g": 1,
+    "s": "Toán học",
+    "topic": "Số và phép tính",
+    "t": "Nhận biết và đọc các số từ 0 đến 10",
+    "d": "Đếm đồ vật, đọc, viết và ghép số với số lượng tương ứng.",
+    "body": "Số cho biết có bao nhiêu đồ vật trong một nhóm. Khi đếm, mỗi đồ vật chỉ được đếm một lần. Số 0 dùng khi nhóm đang xét không có đồ vật nào.",
+    "steps": [
+      "Quan sát nhóm đồ vật.",
+      "Chỉ lần lượt từng đồ vật và đọc dãy số: một, hai, ba...",
+      "Số đọc ở đồ vật cuối cùng cho biết số lượng của nhóm.",
+      "Nếu nhóm không có đồ vật nào, dùng số 0."
+    ],
+    "example": "Có 4 chiếc lá. Ta đếm: một, hai, ba, bốn. Vậy nhóm có 4 chiếc lá. Nếu chiếc hộp trống, số đồ vật trong hộp là 0.",
+    "exercises": [
+      {
+        "q": "Có 5 quả cam. Chọn số đúng: A. 4   B. 5   C. 6",
+        "a": "B. 5",
+        "why": "Đếm đủ năm quả cam nên chọn số 5."
+      },
+      {
+        "q": "Điền số còn thiếu: 0, 1, 2, __, 4.",
+        "a": "3",
+        "why": "Dãy số tăng thêm 1 sau mỗi bước."
+      },
+      {
+        "q": "Một chiếc đĩa không có quả nào. Có bao nhiêu quả trên đĩa?",
+        "a": "0 quả",
+        "why": "Không có đồ vật nào được biểu thị bằng số 0."
+      }
+    ]
+  },
+  {
+    "g": 1,
+    "s": "Toán học",
+    "topic": "Số và phép tính",
+    "t": "So sánh và sắp xếp các số trong phạm vi 10",
+    "d": "Nhận biết lớn hơn, bé hơn, bằng nhau và sắp xếp số.",
+    "body": "Khi so sánh hai nhóm đồ vật, có thể ghép từng đồ vật ở nhóm này với một đồ vật ở nhóm kia. Nhóm còn thừa đồ vật là nhóm nhiều hơn. Trên dãy số từ 0 đến 10, số ở bên phải lớn hơn số ở bên trái.",
+    "steps": [
+      "Ghép đôi đồ vật của hai nhóm nếu cần so sánh số lượng.",
+      "Nhóm còn thừa đồ vật là nhóm nhiều hơn.",
+      "Đọc dãy số từ trái sang phải để so sánh hai số.",
+      "Dùng dấu >, < hoặc = để viết kết quả."
+    ],
+    "example": "Vì 3 đứng trước 5 trên dãy số nên 3 < 5. Hai số 4 và 4 bằng nhau nên viết 4 = 4.",
+    "exercises": [
+      {
+        "q": "Điền dấu thích hợp: 2 __ 6.",
+        "a": "2 < 6",
+        "why": "2 đứng trước 6 trên dãy số."
+      },
+      {
+        "q": "Điền dấu thích hợp: 7 __ 7.",
+        "a": "7 = 7",
+        "why": "Hai số giống nhau nên bằng nhau."
+      },
+      {
+        "q": "Sắp xếp 5, 1, 3 từ bé đến lớn.",
+        "a": "1, 3, 5",
+        "why": "Đọc theo thứ tự tăng dần trên dãy số."
+      }
+    ]
+  },
+  {
+    "g": 1,
+    "s": "Toán học",
+    "topic": "Số và phép tính",
+    "t": "Tách và gộp số trong phạm vi 10",
+    "d": "Hiểu một số có thể được tạo thành từ hai nhóm nhỏ hơn.",
+    "body": "Một nhóm đồ vật có thể được chia thành hai nhóm nhỏ. Khi gộp hai nhóm lại, ta nhận được số đồ vật ban đầu. Có nhiều cách tách cùng một số.",
+    "steps": [
+      "Đếm tổng số đồ vật.",
+      "Chia đồ vật thành hai nhóm.",
+      "Đếm số đồ vật ở từng nhóm.",
+      "Kiểm tra bằng cách gộp hai nhóm lại."
+    ],
+    "example": "Có 5 bông hoa. Có thể tách thành 2 bông và 3 bông. Khi gộp lại: 2 + 3 = 5.",
+    "exercises": [
+      {
+        "q": "Số 6 có thể tách thành 2 và __.",
+        "a": "4",
+        "why": "2 và 4 gộp lại được 6."
+      },
+      {
+        "q": "Có 1 quả bóng đỏ và 4 quả bóng xanh. Có tất cả bao nhiêu quả?",
+        "a": "5 quả",
+        "why": "1 + 4 = 5."
+      },
+      {
+        "q": "Viết một cách tách số 8 thành hai số.",
+        "a": "Ví dụ: 3 và 5",
+        "why": "3 + 5 = 8. Cũng có những cách đúng khác."
+      }
+    ]
+  },
+  {
+    "g": 1,
+    "s": "Toán học",
+    "topic": "Số và phép tính",
+    "t": "Phép cộng trong phạm vi 10",
+    "d": "Hiểu phép cộng là gộp thêm và thực hiện phép cộng bằng hình ảnh.",
+    "body": "Phép cộng dùng khi gộp các nhóm hoặc khi có thêm đồ vật. Dấu + đọc là cộng, dấu = đọc là bằng.",
+    "steps": [
+      "Xác định nhóm thứ nhất có bao nhiêu đồ vật.",
+      "Xác định nhóm thứ hai có bao nhiêu đồ vật.",
+      "Gộp hai nhóm và đếm tất cả.",
+      "Viết phép tính theo dạng số thứ nhất + số thứ hai = kết quả."
+    ],
+    "example": "Có 3 chiếc bút, thêm 2 chiếc bút. Gộp lại có 5 chiếc bút: 3 + 2 = 5.",
+    "exercises": [
+      {
+        "q": "Tính: 2 + 3 = __.",
+        "a": "5",
+        "why": "Đếm tiếp từ 2 thêm 3 bước: 3, 4, 5."
+      },
+      {
+        "q": "Có 4 con chim, 1 con bay đến. Có tất cả bao nhiêu con?",
+        "a": "5 con",
+        "why": "4 + 1 = 5."
+      },
+      {
+        "q": "Điền số: __ + 2 = 6.",
+        "a": "4",
+        "why": "4 + 2 = 6."
+      }
+    ]
+  },
+  {
+    "g": 1,
+    "s": "Toán học",
+    "topic": "Số và phép tính",
+    "t": "Phép trừ trong phạm vi 10",
+    "d": "Hiểu phép trừ là bớt đi hoặc tìm phần còn lại.",
+    "body": "Phép trừ dùng khi bớt một số đồ vật khỏi nhóm hoặc tìm xem còn lại bao nhiêu. Dấu − đọc là trừ.",
+    "steps": [
+      "Đếm số đồ vật lúc đầu.",
+      "Bớt đi số đồ vật đã cho.",
+      "Đếm số đồ vật còn lại.",
+      "Viết phép tính: số ban đầu − số đã bớt = số còn lại."
+    ],
+    "example": "Có 5 quả bóng, lấy đi 2 quả. Còn lại 3 quả: 5 − 2 = 3.",
+    "exercises": [
+      {
+        "q": "Tính: 7 − 3 = __.",
+        "a": "4",
+        "why": "Bắt đầu từ 7, lùi lại 3 bước: 6, 5, 4."
+      },
+      {
+        "q": "Có 6 quyển vở, cho bạn 1 quyển. Còn lại bao nhiêu quyển?",
+        "a": "5 quyển",
+        "why": "6 − 1 = 5."
+      },
+      {
+        "q": "Điền số: 8 − __ = 5.",
+        "a": "3",
+        "why": "8 − 3 = 5."
+      }
+    ]
+  },
+  {
+    "g": 1,
+    "s": "Toán học",
+    "topic": "Số và phép tính",
+    "t": "Làm quen với các số từ 11 đến 20",
+    "d": "Đọc, viết và nhận biết thứ tự các số từ 11 đến 20.",
+    "body": "Các số từ 11 đến 19 gồm một chục và một số đơn vị. Số 20 gồm hai chục và không có đơn vị lẻ. Khi đọc và viết, cần chú ý thứ tự các chữ số.",
+    "steps": [
+      "Đếm đủ 10 đồ vật để tạo thành một chục.",
+      "Đếm thêm các đồ vật còn lại.",
+      "Gộp một chục với số đơn vị để nhận biết số.",
+      "Đọc dãy số liên tiếp từ 11 đến 20."
+    ],
+    "example": "Có 1 bó gồm 10 que tính và thêm 4 que tính rời. Ta có 10 + 4 = 14 que tính.",
+    "exercises": [
+      {
+        "q": "Số liền sau 16 là số nào?",
+        "a": "17",
+        "why": "Sau 16 là 17 trong dãy số."
+      },
+      {
+        "q": "Số 13 gồm một chục và mấy đơn vị?",
+        "a": "3 đơn vị",
+        "why": "13 = 10 + 3."
+      },
+      {
+        "q": "Điền số còn thiếu: 18, 19, __.",
+        "a": "20",
+        "why": "Số đứng sau 19 là 20."
+      }
+    ]
+  },
+  {
+    "g": 1,
+    "s": "Toán học",
+    "topic": "Số và phép tính",
+    "t": "Làm quen với các số đến 100",
+    "d": "Nhận biết số chục, số đơn vị và đọc viết một số hai chữ số.",
+    "body": "Trong số có hai chữ số, chữ số bên trái chỉ số chục, chữ số bên phải chỉ số đơn vị. Ví dụ, 35 gồm 3 chục và 5 đơn vị.",
+    "steps": [
+      "Nhìn chữ số hàng chục ở bên trái.",
+      "Nhìn chữ số hàng đơn vị ở bên phải.",
+      "Đọc số theo cách đọc số có hai chữ số.",
+      "Có thể biểu diễn số bằng các bó 10 và các đơn vị rời."
+    ],
+    "example": "Số 42 gồm 4 chục và 2 đơn vị, tức là 40 + 2.",
+    "exercises": [
+      {
+        "q": "Số 27 gồm mấy chục và mấy đơn vị?",
+        "a": "2 chục và 7 đơn vị",
+        "why": "Chữ số 2 ở hàng chục, chữ số 7 ở hàng đơn vị."
+      },
+      {
+        "q": "Viết số gồm 5 chục và 3 đơn vị.",
+        "a": "53",
+        "why": "5 chục là 50; thêm 3 đơn vị được 53."
+      },
+      {
+        "q": "Số liền trước 60 là số nào?",
+        "a": "59",
+        "why": "59 đứng ngay trước 60."
+      }
+    ]
+  },
+  {
+    "g": 1,
+    "s": "Toán học",
+    "topic": "Hình học và đo lường",
+    "t": "Nhận biết một số hình phẳng và hình khối",
+    "d": "Nhận biết hình vuông, hình tròn, hình tam giác, hình chữ nhật và một số khối quen thuộc.",
+    "body": "Ta gặp hình học trong nhiều đồ vật hằng ngày. Mặt đồng hồ thường có dạng hình tròn; mặt quyển sách thường có dạng hình chữ nhật. Một số vật có dạng khối hộp chữ nhật, khối lập phương hoặc khối cầu.",
+    "steps": [
+      "Quan sát đường bao hoặc mặt của đồ vật.",
+      "Tìm các đặc điểm dễ nhận biết như cạnh, góc hoặc mặt cong.",
+      "So sánh với hình đã học.",
+      "Gọi tên hình phù hợp; không chỉ dựa vào màu sắc hoặc kích thước."
+    ],
+    "example": "Khăn tay vuông thường có dạng hình vuông; chiếc đĩa tròn có dạng hình tròn; hộp quà có thể có dạng khối hộp hoặc khối lập phương.",
+    "exercises": [
+      {
+        "q": "Hình nào không có cạnh thẳng: hình tròn hay hình tam giác?",
+        "a": "Hình tròn",
+        "why": "Đường bao hình tròn cong, không gồm các cạnh thẳng."
+      },
+      {
+        "q": "Mặt quyển vở thường gần với hình nào?",
+        "a": "Hình chữ nhật",
+        "why": "Mặt vở thường có bốn cạnh, hai cặp cạnh đối diện bằng nhau."
+      },
+      {
+        "q": "Quả bóng thường gợi đến khối nào?",
+        "a": "Khối cầu",
+        "why": "Quả bóng có dạng tròn đều trong không gian."
+      }
+    ]
+  },
+  {
+    "g": 1,
+    "s": "Toán học",
+    "topic": "Hình học và đo lường",
+    "t": "So sánh độ dài và làm quen đo lường",
+    "d": "So sánh dài hơn, ngắn hơn, cao hơn và sử dụng đơn vị đo phù hợp khi được hướng dẫn.",
+    "body": "Có thể so sánh độ dài bằng cách đặt hai vật cùng điểm đầu. Vật có phần còn thừa dài hơn. Khi đo bằng đơn vị không chuẩn như gang tay hoặc que tính, cần dùng cùng một đơn vị và đo liên tiếp, không để hở hoặc chồng lấn.",
+    "steps": [
+      "Đặt hai vật cùng điểm đầu để so sánh trực tiếp.",
+      "Nếu đo, chọn một đơn vị đo phù hợp.",
+      "Đặt các đơn vị nối tiếp nhau, không chồng lấn và không để khoảng trống.",
+      "Đếm số đơn vị đã dùng và ghi kết quả."
+    ],
+    "example": "Một chiếc bút dài bằng 6 que tính đặt nối tiếp. Ta nói chiều dài chiếc bút bằng 6 que tính (theo cách đo này).",
+    "exercises": [
+      {
+        "q": "Khi so sánh hai chiếc thước, nên đặt chúng như thế nào?",
+        "a": "Đặt cùng điểm đầu",
+        "why": "Cùng điểm đầu giúp nhìn rõ chiếc nào dài hơn."
+      },
+      {
+        "q": "Khi đo bằng que tính, có được để khoảng trống giữa các que không?",
+        "a": "Không",
+        "why": "Các que cần đặt nối tiếp nhau để kết quả không bị sai lệch."
+      },
+      {
+        "q": "Nếu một dải giấy dài bằng 4 gang tay của cùng một người, kết quả đo là bao nhiêu gang tay?",
+        "a": "4 gang tay",
+        "why": "Đã dùng 4 đơn vị gang tay."
+      }
+    ]
+  },
+  {
+    "g": 1,
+    "s": "Toán học",
+    "topic": "Thời gian và dữ liệu",
+    "t": "Làm quen với thời gian và dữ liệu đơn giản",
+    "d": "Nhận biết một số thời điểm quen thuộc trong ngày và đọc thông tin từ nhóm hình hoặc bảng đơn giản.",
+    "body": "Trong ngày có buổi sáng, trưa, chiều và tối. Ta có thể sắp xếp hoạt động theo trình tự thời gian. Dữ liệu đơn giản có thể được thể hiện bằng hình vẽ hoặc bảng đếm.",
+    "steps": [
+      "Nhận biết hoạt động diễn ra vào buổi nào.",
+      "Sắp xếp các hoạt động theo trước và sau.",
+      "Quan sát từng hình hoặc dấu đếm trong bảng.",
+      "Đếm và so sánh số lượng để trả lời câu hỏi."
+    ],
+    "example": "Nếu bảng tranh có 4 hình ngôi sao và 2 hình trái tim, nhóm ngôi sao nhiều hơn nhóm trái tim 2 hình.",
+    "exercises": [
+      {
+        "q": "Hoạt động ăn sáng thường diễn ra vào buổi nào?",
+        "a": "Buổi sáng",
+        "why": "Đây là hoạt động thường diễn ra đầu ngày."
+      },
+      {
+        "q": "Sau buổi chiều thường đến buổi nào?",
+        "a": "Buổi tối",
+        "why": "Trình tự thường dùng: sáng, trưa, chiều, tối."
+      },
+      {
+        "q": "Nhóm A có 3 dấu chấm, nhóm B có 5 dấu chấm. Nhóm nào nhiều hơn?",
+        "a": "Nhóm B",
+        "why": "5 lớn hơn 3 nên nhóm B có nhiều dấu chấm hơn."
+      }
+    ]
+  }
+]
